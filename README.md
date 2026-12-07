@@ -4,13 +4,15 @@
 
 **Product Manager & Full-Stack Web Developer**
 
-### I turn ideas into products people actually use — and pay for.
+### Your website should make you money. I find what's broken — and fix it.
 
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1200&color=22C55E&center=true&vCenter=true&width=700&lines=Product+Manager;Roadmaps+%E2%80%A2+PRDs+%E2%80%A2+User+Stories;Web+Development+%E2%80%A2+Next.js+%E2%80%A2+WordPress;NEED+A+WEBSITE+THAT+ACTUALLY+CONVERTS%3F)
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1200&color=22C55E&center=true&vCenter=true&width=700&lines=I+find+the+problem;Then+I+build+the+solution;Then+you+get+the+results;Product+Manager+%26+Web+Developer)
 
-📍 Lahore, Pakistan • 🎓 BS Computer Science, University of Gujrat (2023)
+Most developers build what you ask for. I start with what's actually costing you — visitors leaving, sales stuck, hours lost to manual work — then I build the fix, and I measure it by the result.
 
 5+ years in product and engineering — at ScrapeByte, GulzarSoft, Nexthon and Shaudan B2B — shipping web and mobile products end to end, from discovery to delivery.
+
+📍 Lahore, Pakistan • 🎓 BS Computer Science, University of Gujrat (2023)
 
 ![Helped Grow Client Revenue by 80%](https://img.shields.io/badge/Helped_Grow_Client_Revenue_by_80%25-003322?style=for-the-badge&logo=trending-up&logoColor=white)
 
@@ -21,6 +23,24 @@
 
 ---
 
+## How I solve problems for clients
+
+**Problem: your website is slow, and visitors leave.**
+Solution: I rebuild it fast, with a clear journey from visit to booking or sale.
+Value: a real-estate site went from 6.8s to 2.1s load time — and bookings rose +184% in 30 days.
+
+**Problem: sales are stuck, and there's no clear way to buy or book.**
+Solution: I rebuild the site and the sales flow around how customers actually decide.
+Value: a client's sales rose +50% after the rebuild.
+
+**Problem: manual work is eating your team's hours.**
+Solution: I automate it — Python web scraping, n8n workflows, and AI workflows that do the repetitive work.
+Value: manual effort cut by 40% across the projects I ran.
+
+**Problem: you have an idea, but no product.**
+Solution: I run discovery, set the roadmap and PRD, then build and ship it with you.
+Value: a live product people can use — like WattCost and SubCost below — not just a plan.
+
 ## What I do as a Product Manager
 
 - **Discovery** — user interviews, problem validation, and turning vague ideas into clear problems worth solving
@@ -29,8 +49,6 @@
 - **Growth** — analytics, experiments, and improving activation, retention and revenue
 
 ## Web development
-
-I build fast, conversion-focused websites and web apps — fixing leaky websites and manual work with code and automation.
 
 - **Full-stack web apps** — Next.js, React, MERN, and WordPress
 - **Ecommerce & business sites** — for coaches, SMEs, startups and ecommerce brands
