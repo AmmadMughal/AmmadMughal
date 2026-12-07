@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Ammad Mughal 👋</h1>
+<h1 align="center">Hi, I'm Muhammad Ammad Umer 👋</h1>
 
 <p align="center">Product Manager & Full-Stack Developer — Lahore, Pakistan</p>
 
