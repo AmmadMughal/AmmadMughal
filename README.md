@@ -2,7 +2,7 @@
 
 <p align="center">Product Manager & Full-Stack Developer — Lahore, Pakistan</p>
 
-<p align="center">Founder & CEO of <b>The Junk Tech</b> • 5+ years shipping code • BS Computer Science, University of Gujrat (2023)</p>
+<p align="center"5+ Years Shipping Code • BS Computer Science, University of Gujrat (2023)</p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
