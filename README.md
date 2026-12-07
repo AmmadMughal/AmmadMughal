@@ -49,3 +49,5 @@ Private client and product work is available on request.
 
 - Portfolio: https://ammadmughal.netlify.app
 - GitHub: https://github.com/AmmadMughal
+
+- LinkedIn: https://www.linkedin.com/in/muhammad-ammad-umer-7b197823a
