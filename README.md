@@ -41,6 +41,10 @@ Front-end capstone assignment — a restaurant website built as a course capston
 Estimate what any appliance costs to run, from watts, hours and your electricity rate.
 - https://wattcost-ebon.vercel.app
 
+### SubCost
+See what subscriptions add up to and model what you could save by removing or changing them.
+- https://subcost.vercel.app/
+
 Private client and product work is available on request.
 
 ## 📊 GitHub stats
