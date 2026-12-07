@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Muhammad Ammad %20Umer&fontSize=55&fontColor=ffffff&animation=fadeIn" alt="Muhammad Ammad Umer banner">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B3D2E&height=220&section=header&text=Muhammad Ammad %20Umer&fontSize=55&fontColor=ffffff&animation=fadeIn" alt="Muhammad Ammad Umer banner">
 
 <h1 align="center">Hi, I'm Muhammad Ammad Umer 👋</h1>
 
@@ -6,7 +6,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Product+Manager;Full-Stack+Developer;Next.js+%7C+React+%7C+Flutter;Python+%26+AI+Automation" alt="Typing">
 </p>
 
-<p align="center">📍 Lahore, Pakistan &nbsp;•&nbsp; 💼 Founder & CEO, The Junk Tech &nbsp;•&nbsp; 🎓 BS Computer Science, University of Gujrat (2023)</p>
+<p align="center">📍 Lahore, Pakistan&nbsp;•&nbsp;🎓 BS Computer Science, University of Gujrat (2023)</p>p>
 
 <p align="center">5+ years shipping code — from product thinking to a live, working app — and automating the manual work around it.</p>
 
@@ -60,24 +60,12 @@ Front-end capstone assignment — a restaurant website built as a course capston
 
 Private client and product work is available on request.
 
-## 📊 GitHub stats
+## 🔥 GitHub streak
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=AmmadMughal&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmmadMughal&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
-</p>
-
-<p align="center">
+p align="center">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=AmmadMughal&theme=tokyonight&hide_border=true" alt="GitHub streak">
 </p>
 
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=AmmadMughal&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub trophies">
-</p>
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AmmadMughal&theme=tokyo-night&hide_border=true" alt="Activity graph">
-</p>
 
 ## 🔗 Find me
 
@@ -85,4 +73,4 @@ Private client and product work is available on request.
 - 💼 LinkedIn: https://www.linkedin.com/in/muhammad-ammad-umer-7b197823a
 - 🐙 GitHub: https://github.com/AmmadMughal
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" alt="Footer banner">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B3D2E&height=120&section=footer" alt="Footer banner">
