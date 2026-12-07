@@ -1,4 +1,4 @@
-![Muhammad Ammad Umer — Need a website that actually converts?](banner.png)
+![Muhammad Ammad Umer — Need a website that actually converts?](banner.gif)
 
 # Hi, I'm Muhammad Ammad Umer 👋
 
@@ -65,7 +65,11 @@ Private client and product work is available on request.
 
 ## 🔥 GitHub streak
 
-![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=AmmadMughal&theme=tokyonight&hide_border=true)
+<div align="center">
+
+![Muhammad Ammad Umer GitHub streak](streak.gif)
+
+</div>
 
 ## 🔗 Find me
 
