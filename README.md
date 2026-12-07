@@ -1,16 +1,14 @@
-![Muhammad Ammad Umer — Need a website that actually converts?](banner.gif)
-
-# Hi, I'm Muhammad Ammad Umer 👋
+# Muhammad Ammad Umer 👋
 
 **Product Manager & Full-Stack Developer**
 
 ### Websites That Turn Visitors Into Bookings, Clients & Sales
 
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1200&color=22C55E&center=true&vCenter=true&width=700&lines=NEED+A+WEBSITE+THAT+ACTUALLY+CONVERTS%3F;PRODUCT+MANAGER+%26+FULL-STACK+DEVELOPER;DM+ME+OR+BOOK+A+FREE+CALL)
+
 📍 Lahore, Pakistan • 🎓 BS Computer Science, University of Gujrat (2023)
 
 5+ years shipping code — from product thinking to a live, working app — and automating the manual work around it.
-
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=22C55E&center=true&vCenter=true&width=500&lines=Product+Manager;Full-Stack+Developer;Next.js+%7C+React+%7C+Flutter;Python+%26+AI+Automation)
 
 ![Helped Grow Client Revenue by 80%](https://img.shields.io/badge/Helped_Grow_Client_Revenue_by_80%25-003322?style=for-the-badge&logo=trending-up&logoColor=white)
 
