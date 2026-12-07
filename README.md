@@ -1,14 +1,14 @@
 # Muhammad Ammad Umer 👋
 
-**Product Manager & Full-Stack Developer**
+**Product Manager**
 
-### Websites That Turn Visitors Into Bookings, Clients & Sales
+### I turn ideas into products people actually use — and pay for.
 
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1200&color=22C55E&center=true&vCenter=true&width=700&lines=NEED+A+WEBSITE+THAT+ACTUALLY+CONVERTS%3F;PRODUCT+MANAGER+%26+FULL-STACK+DEVELOPER;DM+ME+OR+BOOK+A+FREE+CALL)
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1200&color=22C55E&center=true&vCenter=true&width=700&lines=Product+Manager;Roadmaps+%E2%80%A2+PRDs+%E2%80%A2+User+Stories;Discovery+%E2%80%A2+Delivery+%E2%80%A2+Growth;Product+Manager+who+also+builds)
 
 📍 Lahore, Pakistan • 🎓 BS Computer Science, University of Gujrat (2023)
 
-5+ years shipping code — from product thinking to a live, working app — and automating the manual work around it.
+5+ years in product and engineering — at ScrapeByte, GulzarSoft, Nexthon and Shaudan B2B — shipping web and mobile products end to end, from discovery to delivery.
 
 ![Helped Grow Client Revenue by 80%](https://img.shields.io/badge/Helped_Grow_Client_Revenue_by_80%25-003322?style=for-the-badge&logo=trending-up&logoColor=white)
 
@@ -19,28 +19,44 @@
 
 ---
 
-## What I do
+## What I do as a Product Manager
 
-Product Management • Full-Stack Web Development • Flutter • Python Scraping & AI Automation
+- **Discovery** — user interviews, problem validation, and turning vague ideas into clear problems worth solving
+- **Strategy** — roadmaps, prioritisation, and PRDs that engineers can actually build from
+- **Delivery** — Agile / Scrum, user stories, and shipping on time with the team
+- **Growth** — analytics, experiments, and improving activation, retention and revenue
 
-## Tech stack
+## Product toolkit
+
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+![Miro](https://img.shields.io/badge/Miro-FFD02F?style=for-the-badge&logo=miro&logoColor=black)
+![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
+![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
+
+## I also build
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
-## Featured work
+## Featured products
 
-**⚡ WattCost** — Estimate what any appliance costs to run. Live: https://wattcost-ebon.vercel.app
+**⚡ WattCost** — Product Manager and builder. Estimate what any appliance costs to run. Live: https://wattcost-ebon.vercel.app
 
-**💰 SubCost** — See what subscriptions add up to, and what you could save. Live: https://subcost.vercel.app/
+**💰 SubCost** — Product Manager and builder. See what subscriptions add up to, and what you could save. Live: https://subcost.vercel.app/
 
 **🔗 P2P-Website** — Peer-to-peer website frontend in HTML, CSS and JavaScript. https://github.com/AmmadMughal/P2P-Website
 
 **🍋 little-lemon-assignment** — Front-end capstone, a restaurant website. https://github.com/AmmadMughal/little-lemon-assignment
+
+## Proof, not promises
+
+- Real-estate rebuild: load time 6.8s → 2.1s, bookings +184% in 30 days
+- Client sales +50% after a rebuild and new sales flow
+- 30+ global projects shipped, 15+ concurrent projects, 95% on-time delivery
 
 ## GitHub streak
 
