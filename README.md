@@ -1,10 +1,12 @@
+![Muhammad Ammad Umer — Need a website that actually converts?](banner.gif)
+
 # Muhammad Ammad Umer 👋
 
-**Product Manager**
+**Product Manager & Full-Stack Web Developer**
 
 ### I turn ideas into products people actually use — and pay for.
 
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1200&color=22C55E&center=true&vCenter=true&width=700&lines=Product+Manager;Roadmaps+%E2%80%A2+PRDs+%E2%80%A2+User+Stories;Discovery+%E2%80%A2+Delivery+%E2%80%A2+Growth;Product+Manager+who+also+builds)
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1200&color=22C55E&center=true&vCenter=true&width=700&lines=Product+Manager;Roadmaps+%E2%80%A2+PRDs+%E2%80%A2+User+Stories;Web+Development+%E2%80%A2+Next.js+%E2%80%A2+WordPress;NEED+A+WEBSITE+THAT+ACTUALLY+CONVERTS%3F)
 
 📍 Lahore, Pakistan • 🎓 BS Computer Science, University of Gujrat (2023)
 
@@ -26,6 +28,15 @@
 - **Delivery** — Agile / Scrum, user stories, and shipping on time with the team
 - **Growth** — analytics, experiments, and improving activation, retention and revenue
 
+## Web development
+
+I build fast, conversion-focused websites and web apps — fixing leaky websites and manual work with code and automation.
+
+- **Full-stack web apps** — Next.js, React, MERN, and WordPress
+- **Ecommerce & business sites** — for coaches, SMEs, startups and ecommerce brands
+- **Speed & conversions** — faster pages, clearer journeys, more bookings and sales
+- **Automation & AI** — Python web scraping, n8n workflows, and AI workflows that cut manual work
+
 ## Product toolkit
 
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
@@ -35,12 +46,16 @@
 ![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
 ![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
 
-## I also build
+## Tech stack
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 ## Featured products
 
