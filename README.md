@@ -37,6 +37,10 @@ Peer-to-peer website frontend in HTML, CSS and JavaScript. Users on the same con
 Front-end capstone assignment — a restaurant website built as a course capstone project.
 - https://github.com/AmmadMughal/little-lemon-assignment
 
+### WattCost
+Estimate what any appliance costs to run, from watts, hours and your electricity rate.
+- https://wattcost-ebon.vercel.app
+
 Private client and product work is available on request.
 
 ## 📊 GitHub stats
