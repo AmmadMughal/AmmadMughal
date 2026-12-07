@@ -19,49 +19,30 @@
 
 ---
 
-## 🚀 What I do
+## What I do
 
-- **Product Management** — roadmaps, requirements, user stories, delivery
-- **Full-Stack Web Development** — Next.js, React, MERN, WordPress
-- **Mobile** — Flutter
-- **Data & Automation** — Python web scraping, n8n, AI workflows
+Product Management • Full-Stack Web Development • Flutter • Python Scraping & AI Automation
 
-## 🛠️ Tech stack
+## Tech stack
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-## ✨ Featured work
+## Featured work
 
-### ⚡ WattCost
-Estimate what any appliance costs to run, from watts, hours and your electricity rate.
-![Live](https://img.shields.io/badge/Live-22C55E?style=flat-square&logo=vercel&logoColor=white)
-🔗 Live: https://wattcost-ebon.vercel.app
+**⚡ WattCost** — Estimate what any appliance costs to run. Live: https://wattcost-ebon.vercel.app
 
-### 💰 SubCost
-See what subscriptions add up to and model what you could save by removing or changing them.
-![Live](https://img.shields.io/badge/Live-22C55E?style=flat-square&logo=vercel&logoColor=white)
-🔗 Live: https://subcost.vercel.app/
+**💰 SubCost** — See what subscriptions add up to, and what you could save. Live: https://subcost.vercel.app/
 
-### 🔗 P2P-Website
-Peer-to-peer website frontend in HTML, CSS and JavaScript. Users on the same connection can exchange data, send and receive files, and message each other.
-🔗 https://github.com/AmmadMughal/P2P-Website
+**🔗 P2P-Website** — Peer-to-peer website frontend in HTML, CSS and JavaScript. https://github.com/AmmadMughal/P2P-Website
 
-### 🍋 little-lemon-assignment
-Front-end capstone assignment — a restaurant website built as a course capstone project.
-🔗 https://github.com/AmmadMughal/little-lemon-assignment
+**🍋 little-lemon-assignment** — Front-end capstone, a restaurant website. https://github.com/AmmadMughal/little-lemon-assignment
 
-Private client and product work is available on request.
-
-## 🔥 GitHub streak
+## GitHub streak
 
 <div align="center">
 
@@ -69,8 +50,6 @@ Private client and product work is available on request.
 
 </div>
 
-## 🔗 Find me
+## Find me
 
-- 🌐 Portfolio: https://ammadmughal.netlify.app
-- 💼 LinkedIn: https://www.linkedin.com/in/muhammad-ammad-umer-7b197823a
-- 🐙 GitHub: https://github.com/AmmadMughal
+🌐 [Portfolio](https://ammadmughal.netlify.app) • 💼 [LinkedIn](https://www.linkedin.com/in/muhammad-ammad-umer-7b197823a) • 🐙 [GitHub](https://github.com/AmmadMughal)
