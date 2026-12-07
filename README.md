@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Ammad%20Mughal&fontSize=55&fontColor=ffffff&animation=fadeIn" alt="Muhammad Ammad Umer banner">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Muhammad Ammad %20Umer&fontSize=55&fontColor=ffffff&animation=fadeIn" alt="Muhammad Ammad Umer banner">
 
 <h1 align="center">Hi, I'm Muhammad Ammad Umer 👋</h1>
 
