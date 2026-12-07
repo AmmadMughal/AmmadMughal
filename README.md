@@ -1,4 +1,4 @@
-![Ammad Mughal — Need a website that actually converts?](banner.png)
+![Muhammad Ammad Umer — Need a website that actually converts?](banner.png)
 
 # Hi, I'm Muhammad Ammad Umer 👋
 
