@@ -1,7 +1,9 @@
 ![Muhammad Ammad Umer — Need a website that actually converts?](banner.gif)
 
-# Muhammad Ammad Umer 👋
-
+<div align="center">
+  
+  # Muhammad Ammad Umer 👋
+  
 **Product Manager & Full-Stack Web Developer**
 
 ### Your website should make you money. I find what's broken — and fix it.
@@ -20,6 +22,8 @@ Most developers build what you ask for. I start with what's actually costing you
 [![Book a Free Call](https://img.shields.io/badge/Book_a_Free_Call-003322?style=for-the-badge&logo=calendly&logoColor=white)](https://www.linkedin.com/in/muhammad-ammad-umer-7b197823a)
 [![Portfolio](https://img.shields.io/badge/Portfolio-003322?style=for-the-badge&logo=netlify&logoColor=white)](https://ammadmughal.netlify.app)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AmmadMughal)
+
+</div>
 
 ---
 
