@@ -99,7 +99,7 @@ Value: a live product people can use — like WattCost and SubCost below — not
 
 <div align="center">
 
-![Muhammad Ammad Umer GitHub streak](streak.gif)
+![Muhammad Ammad Umer GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=AmmadMughal&background=003322&border=003322&stroke=22C55E&ring=22C55E&fire=22C55E&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22C55E&sideLabels=22C55E&dates=FFFFFF&hide_border=true)
 
 </div>
 
