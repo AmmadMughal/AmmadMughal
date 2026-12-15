@@ -93,11 +93,11 @@ Value: a live product people can use — like WattCost and SubCost below — not
 
 **🏥 MedS-Care** — Digital healthcare platform project. Live: https://meds-care-client.vercel.app
 
-**🎮 Flipfall: Gravity Run 2** — One-button HTML5 gravity-flip runner with zones, powerups, star combos and synthesized audio. https://github.com/AmmadMughal/flipfall-gravity-run
+**🎮 Flipfall: Gravity Run 2** — One-button HTML5 gravity-flip runner with zones, powerups, star combos and synthesized audio.
 
-**🌸 Hex Bloom** — 90-second honeycomb match puzzle with cluster clears, cascades, time bonuses and rising levels. https://github.com/AmmadMughal/hex-bloom
+**🌸 Hex Bloom** — 90-second honeycomb match puzzle with cluster clears, cascades, time bonuses and rising levels.
 
-**🚀 Orbit Rush** — Neon HTML5 gravity arcade game with sectors, missions, powerups and dash-shattering asteroids. https://github.com/AmmadMughal/orbit-rush
+**🚀 Orbit Rush** — Neon HTML5 gravity arcade game with sectors, missions, powerups and dash-shattering asteroids.
 
 **🔗 P2P-Website** — Peer-to-peer website frontend in HTML, CSS and JavaScript. https://github.com/AmmadMughal/P2P-Website
 
