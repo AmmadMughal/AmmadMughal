@@ -89,6 +89,12 @@ Value: a live product people can use — like WattCost and SubCost below — not
 
 **🏋️ Workout Planner** — Product Manager and builder. Flexible gym and home workout plans, training and meal logging, and an 80-exercise library with genuine video demos for 55 exercises. Live: https://workout-planner-orpin-psi.vercel.app
 
+**🎮 Flipfall: Gravity Run 2** — One-button HTML5 gravity-flip runner with zones, powerups, star combos and synthesized audio. https://github.com/AmmadMughal/flipfall-gravity-run
+
+**🌸 Hex Bloom** — 90-second honeycomb match puzzle with cluster clears, cascades, time bonuses and rising levels. https://github.com/AmmadMughal/hex-bloom
+
+**🚀 Orbit Rush** — Neon HTML5 gravity arcade game with sectors, missions, powerups and dash-shattering asteroids. https://github.com/AmmadMughal/orbit-rush
+
 **🔗 P2P-Website** — Peer-to-peer website frontend in HTML, CSS and JavaScript. https://github.com/AmmadMughal/P2P-Website
 
 **🍋 little-lemon-assignment** — Front-end capstone, a restaurant website. https://github.com/AmmadMughal/little-lemon-assignment
