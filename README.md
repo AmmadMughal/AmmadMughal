@@ -89,6 +89,10 @@ Value: a live product people can use — like WattCost and SubCost below — not
 
 **🏋️ Workout Planner** — Product Manager and builder. Flexible gym and home workout plans, training and meal logging, and an 80-exercise library with genuine video demos for 55 exercises. Live: https://workout-planner-orpin-psi.vercel.app
 
+**🧾 PromptToInvoice** — AI-assisted invoicing project for turning text into invoice drafts. Live: https://prompt-to-invoice-jade.vercel.app
+
+**🏥 MedS-Care** — Digital healthcare platform project. Live: https://meds-care-client.vercel.app
+
 **🎮 Flipfall: Gravity Run 2** — One-button HTML5 gravity-flip runner with zones, powerups, star combos and synthesized audio. https://github.com/AmmadMughal/flipfall-gravity-run
 
 **🌸 Hex Bloom** — 90-second honeycomb match puzzle with cluster clears, cascades, time bonuses and rising levels. https://github.com/AmmadMughal/hex-bloom
