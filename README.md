@@ -87,7 +87,7 @@ Value: a live product people can use — like WattCost and SubCost below — not
 
 **🛒 PricePerUnit** — Product Manager and builder. Compare grocery package sizes and multipacks by true price per unit. Live: https://priceperunit-xi.vercel.app
 
-**🏋️ Workout Planner** — Product Manager and builder. Flexible gym and home workout plans, training and meal logging, and an 80-exercise library with genuine video demos for 55 exercises. Live: https://workout-planner-orpin-psi.vercel.app
+**🏋️ Workout Planner** — Product Manager and builder. Flexible gym and home workout plans, training and meal logging, and an 80-exercise library with genuine video demos for 55 exercises. Live: https://workout-planner-orpin-psi.vercel.app · Code: https://github.com/AmmadMughal/workout-planner
 
 **🧾 PromptToInvoice** — AI-assisted invoicing project for turning text into invoice drafts. Live: https://prompt-to-invoice-jade.vercel.app
 
@@ -98,8 +98,6 @@ Value: a live product people can use — like WattCost and SubCost below — not
 **🌸 Hex Bloom** — 90-second honeycomb match puzzle with cluster clears, cascades, time bonuses and rising levels. Live: https://hex-bloom-gamma.vercel.app
 
 **🚀 Orbit Rush** — Neon HTML5 gravity arcade game with sectors, missions, powerups and dash-shattering asteroids. Live: https://orbit-rush-rust.vercel.app
-
-**🔗 P2P-Website** — Peer-to-peer website frontend in HTML, CSS and JavaScript. https://github.com/AmmadMughal/P2P-Website
 
 **🍋 little-lemon-assignment** — Front-end capstone, a restaurant website. https://github.com/AmmadMughal/little-lemon-assignment
 
