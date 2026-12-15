@@ -85,6 +85,8 @@ Value: a live product people can use — like WattCost and SubCost below — not
 
 **💰 SubCost** — Product Manager and builder. See what subscriptions add up to, and what you could save. Live: https://subcost.vercel.app/
 
+**🏋️ Workout Planner** — Product Manager and builder. Flexible gym and home workout plans, training and meal logging, and an 80-exercise library with genuine video demos for 55 exercises. Live: https://workout-planner-orpin-psi.vercel.app
+
 **🔗 P2P-Website** — Peer-to-peer website frontend in HTML, CSS and JavaScript. https://github.com/AmmadMughal/P2P-Website
 
 **🍋 little-lemon-assignment** — Front-end capstone, a restaurant website. https://github.com/AmmadMughal/little-lemon-assignment
