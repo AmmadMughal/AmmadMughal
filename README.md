@@ -93,6 +93,8 @@ Value: a live product people can use — like WattCost and SubCost below — not
 
 **🏥 MedS-Care** — Digital healthcare platform project. Live: https://meds-care-client.vercel.app
 
+**🔗 PeerLink (P2P Website)** — Private rooms for peer-to-peer chat and direct file transfer. Live: https://p2p-website-production-9d52bf96.up.railway.app/
+
 **🎮 Flipfall: Gravity Run 2** — One-button HTML5 gravity-flip runner with zones, powerups, star combos and synthesized audio. Live: https://flipfall-gravity-run.vercel.app
 
 **🌸 Hex Bloom** — 90-second honeycomb match puzzle with cluster clears, cascades, time bonuses and rising levels. Live: https://hex-bloom-gamma.vercel.app
